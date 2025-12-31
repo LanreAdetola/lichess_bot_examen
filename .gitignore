@@ -1,0 +1,60 @@
+# Config files (user-specific, contains tokens)
+config.yml
+# Keep the default template
+!config.yml.default
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.venv/
+.env/
+env/
+chess_nn/venv/
+
+# Engines (user-specific binaries)
+/engines/*
+!/engines/README.md
+
+# Logs
+lichess_bot_auto_logs/*
+*.log
+
+# OS / Editor
+.DS_Store
+.vscode/
+.vs/
+.idea/
+
+# Training artifacts (large / reproducible)
+models/*.keras
+models/*.h5
+models/*.ckpt
+models/*.pb
+chess_nn/models/*.keras
+chess_nn/models/*.h5
+
+# Move vocab is REQUIRED for inference → DO NOT ignore
+# models/move_to_int.json
+# chess_nn/models/move_to_int.json
+
+# Raw datasets (too large for GitHub)
+data/*.pgn
+data/**/*.pgn
+chess_nn/data/*.pgn
+
+# Azure ML / Jupyter
+.ipynb_checkpoints/
+.azureml/
+outputs/
+logs/
+
+# Temporary files
+TEMP/
+tmp/
