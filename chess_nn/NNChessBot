@@ -1,0 +1,3 @@
+#!/bin/bash
+exec /Users/november/Desktop/chess_nn/venv/bin/python uci_engine.py
+

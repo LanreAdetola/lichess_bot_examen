@@ -37,7 +37,7 @@ models/*.keras
 models/*.h5
 models/*.ckpt
 models/*.pb
-chess_nn/models/*.keras
+# chess_nn/models/*.keras  # Allowing NN models to be committed
 chess_nn/models/*.h5
 
 # Move vocab is REQUIRED for inference → DO NOT ignore
